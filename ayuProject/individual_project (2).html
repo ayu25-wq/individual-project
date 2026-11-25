@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Project - Survey Form</title>
+    
+   */i can't download the fonts as you thought, because I tried many times but the fonts didn't appear in m code*/
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Qwigley&family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            background-color: #ffffff;
+            margin: 20px;
+            padding: 0;
+            color: #111;
+        }
+        .main-container {
+            max-width: 750px;
+            margin: 0 auto;
+            border: 2px solid #b55d5d;
+            border-radius: 15px;
+            padding: 8px;
+            background-color: #ffffff;
+        }
+
+        .header-banner {
+            background-color: #7cc4fa;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            padding: 15px 10px;
+            text-align: center;
+        }
+
+        .header-banner h1 {
+            font-family: "Sixtyfour Convergence", sans-serif;
+            margin: 0;
+            font-size: 28px;
+            display: inline-block;
+            border-bottom: 3px solid #2b4c9b;
+            padding-bottom: 4px;
+            letter-spacing: 2px;
+        }
+        .header-banner .big-letter {
+            font-size: 36px;
+        }
+
+        .top-info-bar {
+            background-color: #fde4c3;
+            padding: 12px 15px;
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .top-info-bar label {
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .top-info-bar input[type="text"] {
+            padding: 4px 6px;
+            border: 1px solid #999;
+            border-radius: 4px;
+            width: 110px;
+        }
+
+        .btn-blue {
+            background-color: #1a8cff;
+            color: white;
+            border: none;
+            padding: 7px 14px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-blue:hover {
+            background-color: #0073e6;
+        }
+
+        .survey-section {
+            background-color: #d6e9ff;
+            margin-top: 8px;
+            padding: 15px 20px 25px 20px;
+        }
+
+        .survey-title-box {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .survey-title {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 32px;
+            font-weight: bold;
+            color: #151b54;
+            letter-spacing: 18px;
+            display: inline-block;
+            border-bottom: 3px solid #151b54;
+            padding: 0 15px 2px 15px;
+            margin: 0;
+        }
+
+        .survey-title .big-s,
+        .survey-title .big-f {
+            font-size: 46px;
+        }
+
+        .subtitle {
+            font-family: "Qwigley", cursive;
+            font-size: 18px;
+            color: #1c2841;
+            margin: 5px 0 0 0;
+        }
+        fieldset.card-green {
+            background-color: #dcf7dc;
+            border: 2px solid #2e8b3c;
+            border-radius: 12px;
+            padding: 15px 20px 20px 20px;
+            margin-bottom: 25px;
+            box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.25);
+        }
+
+        fieldset.card-green legend {
+            background-color: #3da336;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            padding: 5px 14px;
+            border-radius: 6px;
+        }
+
+        fieldset.card-orange {
+            background-color: #faebd7;
+            border: 2px solid #d9822b;
+            border-radius: 12px;
+            padding: 15px 20px 20px 20px;
+            margin-bottom: 10px;
+            box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.25);
+        }
+
+        fieldset.card-orange legend {
+            background-color: #e68a2e;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            padding: 5px 14px;
+            border-radius: 6px;
+        }
+        .form-row {
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+        .form-row label.bold-label {
+            font-weight: bold;
+        }
+        .green-text {
+            color: #267326;
+        }
+
+        input[type="email"] {
+            padding: 4px 8px;
+            border: 1px solid #999;
+            border-radius: 4px;
+            width: 150px;
+        }
+
+        select {
+            padding: 3px 6px;
+            border-radius: 4px;
+            border: 1px solid #777;
+            background-color: white;
+        }
+
+        .options-group {
+            margin-top: 6px;
+            margin-bottom: 14px;
+            font-size: 13px;
+        }
+
+        .options-group label {
+            margin-right: 10px;
+        }
+        .red-text {
+            color: #d9381e;
+        }
+
+        textarea {
+            width: 340px;
+            max-width: 100%;
+            height: 65px;
+            margin-top: 6px;
+            border: 1px solid #999;
+            border-radius: 6px;
+            padding: 6px;
+            font-family: inherit;
+        }
+
+        .bottom-link-bar {
+            background-color: #d6e9ff;
+            margin-top: 8px;
+            padding: 10px 15px;
+        }
+
+        .bottom-link-bar a {
+            color: #0000ee;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .submit-bar {
+            margin-top: 10px;
+            padding: 5px 0;
+        }
+
+        .btn-green {
+            background-color: #3da336;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-green:hover {
+            background-color: #2e8528;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <div class="main-container">
+        <div class="header-banner">
+            <h1><span class="big-letter">C</span>SS <span class="big-letter">P</span>ROJECT</h1>
+        </div>
+
+        <form action="#" method="post">
+            <div class="top-info-bar">
+                <div>
+                    <label for="name">Name :</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div>
+                    <label for="major">Major :</label>
+                    <input type="text" id="major" name="major">
+                </div>
+                <button type="submit" class="btn-blue">Submit your Information</button>
+            </div>
+
+            <div class="survey-section">
+                <div class="survey-title-box">
+                    <h2 class="survey-title"><span class="big-s">S</span>urvey <span class="big-f">F</span>orm</h2>
+                    <p class="subtitle">Please fill this form as best as you can! Following all the CSS rules. Thank you so much. GBU as always.</p>
+                </div>
+
+                <fieldset class="card-green">
+                    <legend>Your Details:</legend>
+
+                    <div class="form-row">
+                        <label for="email" class="bold-label green-text">Email :</label>
+                        <input type="email" id="email" name="email" placeholder="example@gmail.com">
+                    </div>
+
+                    <div class="form-row">
+                        <label class="bold-label green-text">Gender :</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+                    </div>
+
+                    <div class="form-row" style="margin-bottom: 0;">
+                        <label for="grade" class="bold-label green-text">Grade :</label>
+                        <select id="grade" name="grade">
+                            <option value="freshman" selected>Freshman</option>
+                            <option value="sophomore">Sophomore</option>
+                            <option value="junior">Junior</option>
+                            <option value="senior">Senior</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset class="card-orange">
+                    <legend>Questions :</legend>
+
+                    <div class="form-row">
+                        <label for="semester" class="bold-label">How is your semester going?</label>
+                        <select id="semester" name="semester">
+                            <option value="excellent" selected>Excellent</option>
+                            <option value="good">Good</option>
+                            <option value="average">Average</option>
+                            <option value="bad">Bad</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <label class="bold-label">What class are you struggling with?</label>
+                        <div class="options-group">
+                            <input type="checkbox" id="web" name="struggle" value="web">
+                            <label for="web">Web</label>
+
+                            <input type="checkbox" id="python" name="struggle" value="python">
+                            <label for="python">Python</label>
+
+                            <input type="checkbox" id="english" name="struggle" value="english">
+                            <label for="english">English</label>
+
+                            <input type="checkbox" id="math" name="struggle" value="math">
+                            <label for="math">Math</label>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <label class="bold-label">What day do you like the most?</label>
+                        <div class="options-group">
+                            <input type="radio" id="mon" name="fav_day" value="monday">
+                            <label for="mon">Monday</label>
+
+                            <input type="radio" id="tue" name="fav_day" value="tuesday">
+                            <label for="tue" class="red-text">Tuesday</label>
+
+                            <input type="radio" id="wed" name="fav_day" value="wednesday">
+                            <label for="wed" class="red-text">Wednesday</label>
+
+                            <input type="radio" id="thu" name="fav_day" value="thursday">
+                            <label for="thu">Thursday</label>
+
+                            <input type="radio" id="fri" name="fav_day" value="friday">
+                            <label for="fri">Friday</label>
+                        </div>
+                    </div>
+
+                    <div class="form-row" style="margin-bottom: 0;">
+                        <label for="comments" class="bold-label">Comments</label><br>
+                        <textarea id="comments" name="comments"></textarea>
+                    </div>
+                </fieldset>
+            </div>
+
+            <div class="bottom-link-bar">
+                <a href="#top">Go to the Top</a>
+            </div>
+            
+            <div class="submit-bar">
+                <button type="submit" class="btn-green">Submit review</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
