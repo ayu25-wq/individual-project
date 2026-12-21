@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Practice</title>
+    <script>
+        function setResults(resultString){
+            var tempString = resultString;
+            
+            if (document.getElementById("radioLC").checked){
+                tempString= tempString.toLowerCase();
+            }else if (document.getElementById("radioUC").checked){
+                tempString= tempString.toUpperCase();
+            }
+            document.getElementById("resultField").value = tempString;
+        }
+        function resetForm(){
+            document.getElementById("resultField").value = "";
+            document.getElementById("radioLC").checked = true;
+        }
+        function changeCase(){
+            var currentResult = document.getElementById("resultField").value;
+
+            if (document.getElementById("radioLC").checked){
+                document.getElementById("resultField").value = currentResult.toLowerCase();
+                }else {
+                    document.getElementById("resultField").value = currentResult.toUpperCase();
+                }
+        }
+    </script>
+</head>
+<body>
+    <h2>DOM Practice</h2>
+    <button onclick="setResults('Good Results')">Good Results</button>
+    <button onclick="setResults('Bad Results')">Bad Results</button>
+    <br><br>
+
+    <label>Result:</label>
+    <input type="text" id="resultField" readonly>
+    <br><br>
+
+    <input type="radio" id="radioLC" name="display" checked onchange="changeCase()">
+    <label>Lower case</label>
+
+    <input type="radio" id="radioUC" name="display" onchange="changeCase()">
+    <label>Upper case</label>
+
+    <br><br>
+
+    <button onclick="resetForm()">Reset</button>
+</body>
+</html>
